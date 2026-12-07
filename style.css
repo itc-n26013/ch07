@@ -19,7 +19,7 @@ body {
 .site-header,
 .site-footer {
   background-color: var(--main-color);
-  color: #ffffff;
+  color: #243B40;
   text-align: center;
   padding: 24px 16px;
 }
@@ -40,7 +40,7 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   min-height: 250px;
-  color: #243B40;
+  
 
 }
 

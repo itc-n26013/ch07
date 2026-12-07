@@ -1,7 +1,7 @@
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
-  --bg-color: #fff8f0;
-  --text-color: #222222;
+  --main-color: #20A6B2;   /* 沖縄の海の青緑 */
+  --bg-color: #F0FAFA;     /* 淡い水色 */
+  --text-color: #243B40;   /* 深い青みのグレー */
 }
 
 * {
@@ -33,6 +33,10 @@ body {
 
 /* ★⑦ 穴埋め：ヘッダーに背景画像（images/cover.webp）を設定してみよう
    ここは自分で書く！ ヒントは教科書 p.277（7-2「CSSで装飾しよう」） */
+.cover-contact{
+  background-image: url(images/ogp.webp);
+}
+
 .site-header {
 
 }
@@ -71,6 +75,7 @@ h2 {
 .video iframe {
   display: block;
   width: 100%;
+  aspect-ratio: 16 / 9;
   height: auto;
 }
 .map iframe {
